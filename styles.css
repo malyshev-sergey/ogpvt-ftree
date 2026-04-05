@@ -1,0 +1,167 @@
+		body {
+			background-image: url('img/texture.jpg');
+		}
+
+		table,
+		th,
+		td {
+			border: 1px solid black;
+			border-collapse: collapse;
+		}
+
+		.container {
+			display: flex;
+			justify-content: left
+		}
+
+		.main-text {
+			width: 60%;
+			margin-left: auto;
+			margin-right: auto;
+			background: rgb(243, 243, 239);
+			padding: 10px;
+		}
+
+		.m-text {
+			width: 80%;
+			margin-left: auto;
+			margin-right: auto;
+			background: rgb(237, 235, 213);
+			padding: 10px;
+			text-align: justify;
+		}
+
+		.archive-doc {
+			width: 80%;
+			margin-left: auto;
+			margin-right: auto;
+			background: rgb(237, 235, 213);
+			padding: 10px;
+			display: flex;
+			justify-content: center;
+		}
+
+		.archive-doc-table-top {
+			text-align: center;
+			padding: 5px;
+		}
+
+		.archive-doc-table {
+			vertical-align: top;
+			padding: 10px;
+			font-family: "Times New Roman", Times, serif;
+		}
+
+		.image-container {
+			width: 80%;
+			margin-left: auto;
+			margin-right: auto;
+			display: flex;
+			/* Или display: grid; */
+			flex-wrap: wrap;
+			/* Для переноса на новую строку */
+			gap: 15px;
+			/* Отступы между картинками */
+			justify-content: center;
+			/* Центрирование картинок */
+		}
+
+		.foto-image-container {
+			width: 80%;
+			margin-left: auto;
+			margin-right: auto;
+			display: flex;
+			/* Или display: grid; */
+			flex-wrap: wrap;
+			/* Для переноса на новую строку */
+			gap: 15px;
+			/* Отступы между картинками */
+			justify-content: center;
+			/* Центрирование картинок */
+		}
+
+		.image-container a {
+			/* display: block; Чтобы ссылка занимала весь блок */
+			max-width: 15%;
+			/* Адаптивность */
+			border: 1px solid #ccc;
+			/* padding: 5px; */
+
+		}
+
+		.image-container a img {
+			/* display: block; Убирает лишние отступы под картинкой */
+			max-width: 100%;
+			/* Адаптивность */
+			height: 100%;
+			object-fit: fill;
+		}
+
+		.foto-image-container a img {
+			/* display: block; Убирает лишние отступы под картинкой */
+			max-width: 100%;
+			/* Адаптивность */
+			/* height: 100%; */
+			object-fit: fill;
+		}
+
+		.stanza {
+			margin-top: 10px;
+		}
+
+		.show-button {
+			text-decoration: underline;
+			text-decoration-style: dotted;
+			cursor: pointer;
+		}
+
+		.main-line {
+			font-size: larger;
+			font-weight: bold;
+		}
+
+		.ul-tree {
+			margin-top: 1ch;
+		}
+
+        .doc-main {
+			font-size: larger;
+            font-weight: bold;
+		}
+
+		.li-tree {
+			margin-bottom: 1ch;
+		}
+
+		.family_line {
+			text-align: center;
+			font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+			font-size: xx-large;
+			font-style: italic;
+			text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+		}
+
+		.button-link {
+			display: inline-block;
+			padding: 12px 24px;
+			background-color: rgb(237, 235, 213);
+			color: rgb(72, 72, 65);
+			text-decoration: none;
+			border-radius: 25px;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+			transition: all 0.3s ease;
+			font-family: sans-serif;
+			font-weight: bold;
+
+		}
+
+		.button-link:hover {
+			background-color: rgb(144, 143, 130);
+			box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+			color: rgb(255, 255, 255);
+			transform: translateY(-2px);
+		}
+
+		h1 {
+			text-align: center;
+		}
